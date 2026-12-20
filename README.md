@@ -1,4 +1,6 @@
 # Losercore Playlist · MCP + Agent Skill
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nullurl-losercore-agent-tools-a74227de/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nullurl-losercore-agent-tools-a74227de)
+
 
 Public integration tools for [Losercore Playlist](https://losercoreplaylist.com): starter-track discovery, original scene prompts and editable playlist-video drafts. The browser workspace supports free local editing with your own audio and text/LRC.
 
